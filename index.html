@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sand to Sea | Bring water</title>
+<meta name="description" content="A Saudi Arabia travel page where the sand in an hourglass turns into sea as you scroll.">
+<link rel="icon" href="img/rock.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Sand to Sea</a>
+  <nav aria-label="Main"><a href="#make">The glass</a><a href="#menu">Places</a><a href="#about">Coffee</a><a href="#find">Pack</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<div class="far"></div>
+  <h1><span><i>Bring</i></span> <span><i>water</i></span></h1>
+  <div class="say"><p>Eight slow trips through Saudi Arabia, from the old rock tombs to the quiet blue coast.</p><a class="btn" href="#menu">See the places</a></div>
+</div></section>
+
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><svg viewBox="0 0 600 600"><defs><clipPath id="tp"><path d="M160 70H440V130C440 220 330 250 306 296H294C270 250 160 220 160 130Z"/></clipPath><clipPath id="bt"><path d="M294 304H306C330 350 440 380 440 470V530H160V470C160 380 270 350 294 304Z"/></clipPath></defs><path d="M160 70H440V130C440 220 330 250 306 296V304C330 350 440 380 440 470V530H160V470C160 380 270 350 294 304V296C270 250 160 220 160 130Z" fill="#fff" opacity=".55"/><g clip-path="url(#tp)"><path id="s1" d="" fill="#e79a3c"/></g><g clip-path="url(#bt)"><g id="w1"><path d="M-200 0q50-16 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0V400H-200Z" fill="#0d8f9c"/><path d="M-160 22q50-14 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0V400H-160Z" fill="#0a7682"/></g><g id="boat"><path d="M-34 0H34L22 16H-22Z" fill="#c1432b"/><path d="M-2-6V-58L30-10Z" fill="#fff"/><path d="M-6-8V-46L-26-10Z" fill="#fbe2bd"/></g></g><path id="run" d="M300 292V530" stroke="#e79a3c" stroke-width="7"/><path d="M160 70H440V130C440 220 330 250 306 296V304C330 350 440 380 440 470V530H160V470C160 380 270 350 294 304V296C270 250 160 220 160 130Z" fill="none" stroke="#3a1d10" stroke-width="9"/><rect x="126" y="38" width="348" height="34" rx="10" fill="#c1432b"/><rect x="126" y="528" width="348" height="34" rx="10" fill="#c1432b"/><path d="M146 72V528M454 72V528" stroke="#c1432b" stroke-width="12"/></svg></div>
+  <div><h2>Nobody is in a hurry</h2><ol id="steps">
+    <li><h3>A lot of sand</h3><p>Eleven in the morning. Everything is gold, including your ears.</p></li>
+    <li><h3>Less sand</h3><p>Shade, dates, a small cup of coffee. Then another.</p></li>
+    <li><h3>The first blue</h3><p>You smell it before you see it.</p></li>
+    <li><h3>All sea</h3><p>Shoes off. We told you.</p></li>
+  </ol></div>
+</div></div></section>
+
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Places</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
+
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">The third cup</h2><p class="rise">Coffee here is light, made with cardamom, and served in a cup without a handle. One cup is polite. Two is friendly. After the third you gently shake the cup, or they keep pouring.</p><p class="rise">There are always dates. Take two.</p></div>
+  <div class="pic2 rise"><img src="img/tower.webp" alt="A stone tower with a flag in front of green hills" width="558" height="1000" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/map.webp" alt="A map with a notebook, a camera and a leather bag" width="1000" height="800" loading="lazy"></div>
+  <div><h2 class="rise">Pack like a local</h2><p class="rise">A scarf, a hat, one good book, twice the water you think. We bring the tent, the tea and someone who can read the stars.</p><p class="rise"><a class="btn" href="#menu">Choose a place</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(41vw,656px)"><span style="--i:0">S</span><span style="--i:1">a</span><span style="--i:2">n</span><span style="--i:3">d</span></p><div class="wrap foot"><p>Shake out your shoes.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your trips</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Ask for dates</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
+</html>
